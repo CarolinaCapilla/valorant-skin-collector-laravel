@@ -1,5 +1,13 @@
 # Backend — API-only Laravel service
 
+> [!NOTE]
+> **This repository is archived and no longer maintained.** In December 2026 the API moved into the Nuxt frontend as server routes, with the same `/api/v1` paths, on Postgres (Neon). The whole app now runs as a single deploy on Vercel.
+>
+> - Code: [CarolinaCapilla/valorant-skin-collector](https://github.com/CarolinaCapilla/valorant-skin-collector)
+> - Live site: [valorant-skin-collector.vercel.app](https://valorant-skin-collector.vercel.app)
+>
+> The rest of this README describes the Laravel API as it was, kept for reference.
+
 This repository is the backend API for the Valorant Skin Collector project. It's intentionally API-focused (no frontend) and implements user authentication, a cached proxy for the Valorant API, and endpoints to manage a user's skin collection and wishlist.
 
 ## What this service provides
